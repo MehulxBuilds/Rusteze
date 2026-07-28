@@ -1,0 +1,1 @@
+run any file - rustc {filename}.rs && ./{filename}
